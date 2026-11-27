@@ -70,7 +70,7 @@
         <div class="menu-item" data-action="settings">Settings</div>
         <div class="menu-item" data-action="quit">Quit</div>
       </div>
-      <div class="credit">Browser port of the JavaFX project by Nihat Bartu Serttaş &amp; team</div>
+      <div class="credit">Original JavaFX game: Bilkent CS 319, group 1A-SS — Gamze Burcu Ayhan, Ekin Doğaç Öztürk, Farid Mirzayev, Okan Alp Ünver, Nihat Bartu Serttaş<br>Browser port (EaglerSlayTheSpire): relesermton · Slay the Spire by Mega Crit Games</div>
     </div>`;
   }
 
